@@ -1,0 +1,57 @@
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    margin-top: 20px;
+    margin-right: 200px;
+}
+
+.navegacao {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 2rem;
+    font-family: var(--fonte-principal);
+    justify-content: flex-end;
+    background-color: var(--cor-fonte-principal);
+  }
+  
+  .navegacao a {
+    position: relative;
+    color: var(--marrom-medio);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+   
+  }
+  
+  /* Efeito de "scale" e cor no hover */
+  .navegacao a:hover,
+  .navegacao a:focus {
+    color: var(--marrom-medio);
+    transform: scale(1.1);
+  }
+  
+  /* Underline animado */
+  .navegacao a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--marrom-medio);
+    transition: width 0.3s ease;
+  }
+  
+  .navegacao a:hover::after,
+  .navegacao a:focus::after {
+    width: 100%;
+  }
+  
+  /* Para dar uma sombra suave no menu */
+  .navegacao {
+    /* box-shadow: 0 4px 10px rgba(64, 55, 47, 0.5); */
+    border-radius: 8px;
+  }

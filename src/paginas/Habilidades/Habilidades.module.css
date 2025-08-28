@@ -1,0 +1,35 @@
+
+.habilidades {
+    text-align: center;
+    padding: 40px;
+    color: var(--cor-fonte-principal);
+    min-height: 100vh;
+  }
+  
+  .habilidades h1 {
+    color: #333;
+  }
+  
+  .card{
+    width: 200px;
+    height: 200px;
+    background-color: var(--cor-fonte-principal);
+    color: gray;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin: 100px;
+    
+    
+
+}
+  
+.listaHabilidades{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px;
+}

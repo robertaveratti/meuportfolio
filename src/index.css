@@ -1,5 +1,23 @@
-body {
+*{
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --marrom-escuro: #40372F;
+  --marrom-medio:  #A69180;
+  --cor-fonte-principal: #F2ECCE;
+  --cor-fonte-post: ##D9BEA7;
+  --fonte-principal: "Raleway", sans-serif;
+  --fonte-secundaria: "Playfair Display SC", serif;
+  font-family: var(--fonte-principal);
+}
+
+body {
+ 
+  background-color: var(--marrom-escuro);
+
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
